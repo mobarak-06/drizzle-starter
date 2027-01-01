@@ -1,10 +1,6 @@
 import cookieParser from "cookie-parser";
 import cors from "cors";
 import express, { type Request, type Response } from "express";
-import { db } from "./db";
-import { userTable } from "./db/schema/users";
-import { date } from "drizzle-orm/cockroach-core";
-import { eq } from "drizzle-orm";
 import { userRouter } from "./modules/user/user.route";
 
 export const app = express();
